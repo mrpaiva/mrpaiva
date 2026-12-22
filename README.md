@@ -8,6 +8,8 @@ Fora do trabalho, estudo IA aplicada construindo projetos que rodam de verdade: 
 
 **[ai-assistant-scaffolding](https://github.com/mrpaiva/ai-assistant-scaffolding)**: template .NET 8 com Microsoft Agent Framework para começar assistentes de IA. Skills componíveis, provedor de LLM trocável e três barreiras contra prompt injection como middleware, com testes. É onde junto o C# do dia a dia com o que estou estudando.
 
+Escrevi uma série de 3 posts no Medium mostrando como montei, das decisões de arquitetura ao template: [Assistente de IA em C# com Microsoft Agent Framework](https://medium.com/@mrpaiva/list/assistente-de-ia-em-c-com-microsoft-agent-framework-70b650b90173).
+
 ## Outros projetos de estudo
 
 - **[linkedin-voice-agent](https://github.com/mrpaiva/linkedin-voice-agent)**: assistente que escreve posts de LinkedIn na minha voz, aprende com as minhas edições e publica com cadência. Uso no dia a dia desde junho de 2026. Next.js, Prisma, OpenRouter.
